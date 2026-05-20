@@ -25,7 +25,7 @@ npm run preview
 
 Wszystkie publiczne linki i sociale znajdują się w pliku:
 
-- `/home/runner/work/StronaFIB/StronaFIB/src/config/publicConfig.ts`
+- `src/config/publicConfig.ts`
 
 Podmień wartości:
 
